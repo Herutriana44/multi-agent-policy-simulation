@@ -1,0 +1,111 @@
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #1a1a1a;
+  background: #f4f4f2;
+  line-height: 1.5;
+}
+
+body {
+  margin: 0;
+  padding: 0 1.25rem 2rem;
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+header h1 {
+  font-size: 1.35rem;
+  margin-bottom: 0.25rem;
+}
+
+.sub {
+  color: #555;
+  margin-top: 0;
+  font-size: 0.95rem;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+  margin-top: 1rem;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+}
+
+textarea,
+input,
+select {
+  font: inherit;
+  padding: 0.45rem 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.row label {
+  flex: 1 1 140px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+button {
+  font: inherit;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: none;
+  background: #1e4620;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.estimate,
+.meta,
+.quota {
+  font-size: 0.85rem;
+  color: #444;
+}
+
+.log {
+  max-height: 320px;
+  overflow: auto;
+  background: #111;
+  color: #c8e6c9;
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  white-space: pre-wrap;
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 800px) {
+  .chart-grid {
+    grid-template-columns: 1fr;
+  }
+}
